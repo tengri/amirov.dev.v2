@@ -267,8 +267,7 @@ export default async function Home() {
               Experienced full-stack developer, passionate about creating web applications.
               </h1>
               <p className="mt-6 text-base text-zinc-600 dark:text-zinc-400">
-              I’m Ruslan, a software engeneer based in Almaty, Kazakhstan. I’m working as a software engeneer at American startup FandraiseUp as a full-stack developer. In ree time I am improving my skills in React, Typescript, Node.js, TailwindCSS, and other modern web technologies by creating my own games and apps.
-              </p>
+              I’m Ruslan, a software engineer based in Almaty, Kazakhstan. I’m working as a software engineer at American startup FandraiseUp as a full-stack developer. In my free time, I am improving my skills in React, Typescript, Node.js, TailwindCSS, and other modern web technologies by creating my own games and apps.             </p>
             </div>
             <div className="flex flex-3 flex-shrink-0">
               <Image src={portraitImage} alt=""
