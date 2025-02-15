@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, useState } from 'react'
 import Image from 'next/image'
-import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useTheme } from 'next-themes'
 import { Button } from '@/components/Button'
@@ -16,6 +15,8 @@ import clsx from 'clsx'
 
 import { Container } from '@/components/Container'
 import avatarImage from '@/images/avatar.jpg'
+import Link from "next/link";
+
 
 function CloseIcon(props: React.ComponentPropsWithoutRef<'svg'>) {
   return (
@@ -419,10 +420,10 @@ export function Header() {
           >
             <div className="relative flex gap-4">
               <div className="flex flex-1">
-              <a className="bg-blue-500 text-white px-4 py-2 rounded-md pointer-events-auto" href="https://drive.google.com/file/d/1j1hl90nMnroP9hI2o0jyRI1tCa4h2PLz/view?usp=drive_link" target="_blank" >
+              <Link className="bg-blue-500 text-white px-4 py-2 rounded-md pointer-events-auto" href={'/JS_Fullstack_Dev_Amirov.pdf'} target="_blank" >
               Download CV
         {/* <ArrowDownIcon className="h-4 w-4 stroke-zinc-400 transition group-active:stroke-zinc-600 dark:group-hover:stroke-zinc-50 dark:group-active:stroke-zinc-50" /> */}
-      </a>
+      </Link>
                 {/* {!isHomePage && (
                   <AvatarContainer>
                     <Avatar />

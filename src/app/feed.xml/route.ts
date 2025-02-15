@@ -20,8 +20,8 @@ export async function GET(req: Request) {
     author,
     id: siteUrl,
     link: siteUrl,
-    image: `${siteUrl}/favicon.png`,
-    favicon: `${siteUrl}/favicon.png`,
+    image: `${siteUrl}/public/favicon.png`,
+    favicon: `${siteUrl}/public/favicon.png`,
     copyright: `All rights reserved ${new Date().getFullYear()}`,
     feedLinks: {
       rss2: `${siteUrl}/feed.xml`,
