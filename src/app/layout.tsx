@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     'I’m Ruslan, a software engeneer based in Almaty, Kazakhstan. I’m working as a software engeneer at American startup FandraiseUp as a full-stack developer. In ree time I am improving my skills in React, Typescript, Node.js, TailwindCSS, and other modern web technologies by creating my own games and apps.',
   alternates: {
     types: {
-      'application/rss+xml': `${process.env.NEXT_PUBLIC_SITE_URL}/feed.xml`,
+      'application/rss+xml': `https://amirov.dev/feed.xml`,
     },
   },
 }
