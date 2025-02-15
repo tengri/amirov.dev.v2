@@ -261,10 +261,10 @@ export default async function Home() {
     <>
       <Container className="mt-9">
         <div className="max-w-5xl">
-          <div className="flex flex-row gap-4">
+          <div className="flex flex-col lg:flex-row gap-4">
             <div className="flex flex-col gap-4 flex-10">
               <h1 className="text-4xl font-bold tracking-tight text-zinc-800 sm:text-5xl dark:text-zinc-100">
-              Experienced full-stack developer, passionate about creating web applications.
+                Experienced full-stack developer, passionate about creating web applications.
               </h1>
               <p className="mt-6 text-base text-zinc-600 dark:text-zinc-400">
               I’m Ruslan, a software engineer based in Almaty, Kazakhstan. I’m working as a software engineer at American startup FandraiseUp as a full-stack developer. In my free time, I am improving my skills in React, Typescript, Node.js, TailwindCSS, and other modern web technologies by creating my own games and apps.             </p>
