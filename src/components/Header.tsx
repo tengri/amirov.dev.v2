@@ -420,7 +420,7 @@ export function Header() {
           >
             <div className="relative flex gap-4">
               <div className="flex flex-1">
-              <Link className="bg-blue-500 text-white px-4 py-2 rounded-md pointer-events-auto" href={'/JS_Fullstack_Dev_Amirov.pdf'} target="_blank" >
+              <Link className="bg-blue-500 text-white px-4 py-2 rounded-md pointer-events-auto" href={'JS_Fullstack_Dev_Amirov.pdf'} target="_blank" >
               Download CV
         {/* <ArrowDownIcon className="h-4 w-4 stroke-zinc-400 transition group-active:stroke-zinc-600 dark:group-hover:stroke-zinc-50 dark:group-active:stroke-zinc-50" /> */}
       </Link>

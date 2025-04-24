@@ -22,7 +22,6 @@ import image4 from '@/images/photos/image-4.jpg'
 import image5 from '@/images/photos/image-5.jpg'
 import { type ArticleWithSlug, getAllArticles } from '@/lib/articles'
 import { formatDate } from '@/lib/formatDate'
-import avatarImage from '@/images/avatar.jpg'
 import portraitImage from '@/images/portrait.jpg'
 function MailIcon(props: React.ComponentPropsWithoutRef<'svg'>) {
   return (
@@ -270,7 +269,7 @@ export default async function Home() {
               I’m Ruslan, a software engineer based in Almaty, Kazakhstan. I’m working as a software engineer at American startup FandraiseUp as a full-stack developer. In my free time, I am improving my skills in React, Typescript, Node.js, TailwindCSS, and other modern web technologies by creating my own games and apps.             </p>
             </div>
             <div className="flex flex-3 flex-shrink-0">
-              <Image src={portraitImage} alt=""
+              <Image priority src={portraitImage} alt=""
                 className="aspect-square rounded-2xl object-cover" />
             </div>
           </div>
